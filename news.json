@@ -67,5 +67,49 @@
       "license": "PIB Copyright Policy — reproduction permitted with prominent source acknowledgement; third-party material excluded.",
       "imageSource": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357155&lang=2&reg=48"
     }
+  },
+  {
+    "id": "india-coal-production-dispatch-december-2026-20270101",
+    "title": "डिसेंबरमध्ये भारताचे कोळसा उत्पादन ९.४८% वाढून १११.२२ दशलक्ष टन; पुरवठा १६.४६% वाढला",
+    "summary": "कोळसा मंत्रालयाच्या १ जानेवारी २०२७ रोजी प्रसिद्ध केलेल्या आकडेवारीनुसार, डिसेंबर २०२६ मध्ये भारताचे कोळसा उत्पादन ९.४८% वाढून १११.२२ दशलक्ष टन झाले. याच महिन्यात कोळसा dispatch १६.४६% वाढून १०४.९५ दशलक्ष टनांवर पोहोचला. हे आकडे provisional आहेत. Coal India, Singareni आणि captive/commercial mines यांचा उत्पादन व पुरवठ्यात सहभाग नोंदवण्यात आला.",
+    "category": "Energy",
+    "region": "भारत",
+    "country": "भारत",
+    "state": "भारतव्यापी",
+    "district": "देशव्यापी",
+    "city": "नवी दिल्ली (केंद्रीय आकडेवारी)",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358223&lang=1&reg=3",
+    "image": {
+      "url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/image001_20270101172354_3c7a2b.jpg",
+      "alt": "डिसेंबर २०२५ आणि डिसेंबर २०२६ मधील भारताच्या कोळसा उत्पादनाची तुलना करणारे PIB infographic; खाणकामाचे प्रतिनिधिक दृश्य समाविष्ट.",
+      "caption": "PIB infographic: डिसेंबर २०२६ मधील कोळसा उत्पादन १११.२२ दशलक्ष टन; तुलनात्मक आकडे आणि प्रतिनिधिक खाणकामाचे दृश्य.",
+      "credit": "Press Information Bureau, Government of India; Ministry of Coal",
+      "license": "PIB Copyright Policy: reproduction permitted free of charge with prominent source acknowledgement; third-party material excluded.",
+      "imageSource": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358223&lang=1&reg=3"
+    }
+  },
+  {
+    "id": "india-sajag-consumer-grievance-dashboard-20270101",
+    "title": "ग्राहक तक्रारींवर लक्ष ठेवण्यासाठी केंद्र सरकारचे SAJAG Dashboard सुरू",
+    "summary": "केंद्रीय ग्राहक व्यवहार मंत्रालयाने १ जानेवारी २०२७ रोजी SAJAG (Statistical Alert & objective Analysis of Grievances) Dashboard सुरू केल्याची माहिती PIB ने दिली. National Consumer Helpline मार्फत २५ एप्रिल २०२५ ते ३० नोव्हेंबर २०२६ दरम्यान ₹१६५ कोटींपेक्षा अधिक refunds मिळवून देण्यात आले. २०२६ मध्ये मासिक सरासरी तक्रारी २.१८ लाखांपर्यंत पोहोचल्या. Dashboard कंपन्या, क्षेत्रे आणि शहरांमधील तक्रारींच्या असामान्य वाढीचे संकेत देऊन नियामक कारवाईस मदत करणार आहे. हेल्पलाइन क्रमांक १९१५ असून सेवा १७ भाषांत उपलब्ध आहे.",
+    "category": "Governance",
+    "region": "भारत",
+    "country": "भारत",
+    "state": "भारतव्यापी",
+    "district": "देशव्यापी",
+    "city": "नवी दिल्ली — भारत मंडपम",
+    "date": "2027-01-01",
+    "publishedDate": "2027-01-01",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+    "image": {
+      "url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/image001_20270101155248_f65f0a.jpg",
+      "alt": "SAJAG ग्राहक तक्रार विश्लेषण dashboard चे अधिकृत स्क्रीनशॉट.",
+      "caption": "SAJAG Dashboard: National Consumer Helpline मधील तक्रारी, trends आणि alerts दर्शवणारा अधिकृत dashboard स्क्रीनशॉट.",
+      "credit": "Press Information Bureau, Government of India; Department of Consumer Affairs",
+      "license": "PIB Copyright Policy: reproduction permitted free of charge with prominent source acknowledgement; third-party material excluded.",
+      "imageSource": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3"
+    }
   }
 ]
